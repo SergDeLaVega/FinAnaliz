@@ -1,0 +1,19 @@
+# виртуальные окружения
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# data (если не хочешь пушить сырые данные)
+data/
